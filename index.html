@@ -83,11 +83,16 @@ h3{font-size:1.52rem;letter-spacing:-.036em}
 .detail:focus-visible{outline:none}
 .project:has(.detail:focus-visible){outline:3px solid var(--blue);outline-offset:4px}
 .detail .icon{width:17px}
-#about{display:grid;grid-template-columns:1.2fr 1fr;gap:9%}
+#about{display:grid;grid-template-columns:1.3fr 1fr;gap:7%}
 #about h2{margin-bottom:22px}
-#about p{max-width:55ch;font-size:1.085rem}
+#about p{max-width:59ch;font-size:1.085rem;text-wrap:pretty}
 #about p+p{margin-top:14px}
-dl{align-self:center}
+.background{align-self:center}
+.role{border-left:3px solid var(--blue);padding:3px 0 3px 18px;margin-bottom:28px}
+.role h3{display:flex;align-items:center;gap:8px;color:var(--blue);font-size:.95rem;letter-spacing:0;font-weight:650;margin-bottom:10px}
+.role strong{display:block;line-height:1.3;letter-spacing:-.025em;font-size:1.28rem;margin-bottom:4px}
+.role span{display:block;color:var(--sub);text-wrap:pretty}
+.role .dates{margin-top:4px;color:var(--soft);font-size:.94rem}
 dl div+div{margin-top:17px;padding-top:17px;border-top:1px solid var(--edge)}
 dt{font-weight:650;font-size:1.04rem;margin-bottom:4px}
 dd,footer{color:var(--soft)}
@@ -249,14 +254,24 @@ dialog h3{margin:24px 0 10px;font-size:1.125rem;letter-spacing:-.02em}
  <section id="about" aria-labelledby="about-me">
   <div>
    <h2 id="about-me">About me</h2>
-   <p>I studied culinary management before switching to computing at Okanagan College in British Columbia. I expect to graduate in April 2027 and am looking for my first software development role.</p>
-   <p>Beyond web apps and games, I’ve worked on a Java messaging service that uses UDP and compared how sorting algorithms perform as the input grows.</p>
+   <p>I’m studying Computer Information Systems at Okanagan College in Kelowna, British Columbia. I expect to graduate in April 2027 and am looking for my first full-time role in software development.</p>
+   <p>Alongside my studies, I work part-time in international sales at Benepak Plastics Ltd. I answer sales and service questions from overseas customers, design pages for the company website and maintain the company’s network.</p>
+   <p>In TaskMaster, a daily planner I built with a classmate, I worked on how the app handles deadlines. I used the local date on each user’s device to tell “due today” from “overdue” and kept completed tasks out of both categories.</p>
+   <p>In Java, I’ve programmed ship movement for a naval game and built a UDP server that stores and retrieves messages. I’ve also compared three sorting algorithms by timing each one on a copy of the same data.</p>
   </div>
-  <dl>
-   <div><dt>Programming</dt><dd>Java, JavaScript, PHP, Python, C</dd></div>
-   <div><dt>Web &amp; databases</dt><dd>HTML, CSS, Bootstrap, jQuery, MySQL</dd></div>
-   <div><dt>Tools</dt><dd>VS Code, Eclipse, GitHub</dd></div>
-  </dl>
+  <div class="background">
+   <section class="role" aria-labelledby="role-title">
+    <h3 id="role-title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="7" width="19" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12q9 4 18 0M12 13v3"/></svg>Current role</h3>
+    <strong>Benepak Plastics Ltd.</strong>
+    <span>International Sales Representative</span>
+    <span class="dates">Part-time since early 2026</span>
+   </section>
+   <dl aria-label="Technical skills">
+    <div><dt>Programming</dt><dd>Java, JavaScript, PHP, Python, C</dd></div>
+    <div><dt>Web &amp; databases</dt><dd>HTML, CSS, Bootstrap, jQuery, MySQL</dd></div>
+    <div><dt>Tools</dt><dd>VS Code, Eclipse, GitHub</dd></div>
+   </dl>
+  </div>
  </section>
 </main>
 <footer><span>© Jiaxuan</span><a class="repo" href="https://github.com/WalnutJoe"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>WalnutJoe</a></footer>
